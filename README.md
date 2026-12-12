@@ -56,7 +56,7 @@ Local-only (gitignored — see *Privacy & local data*):
 ## Setup
 
 ```bash
-git clone <your-repo-url> Discord-RP-Archive
+git clone https://github.com/AlexzanderGreats/Discord-RP-Archive Discord-RP-Archive
 cd Discord-RP-Archive
 
 python -m venv .venv
